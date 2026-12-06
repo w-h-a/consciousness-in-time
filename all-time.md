@@ -13,11 +13,11 @@
 8. **As I Lay Dying** (Faulkner, 1930)
 9. **The Rings of Saturn** (Sebald, 1995)
 10. **An Artist of the Floating World** (Ishiguro, 1986)
-11. **The Unconsoled** (Ishiguro, 1995) 
-12. **Concrete** (Bernhard, 1982)
 
 ## Tier 2
 
+11. **The Unconsoled** (Ishiguro, 1995) 
+12. **Concrete** (Bernhard, 1982)
 13. **Austerlitz** (Sebald, 2001)
 14. **The Sorrows of Young Werther** (Goethe, 1774)
 15. **Hunger** (Hamsun, 1890)
@@ -34,12 +34,12 @@
 26. **The Hunting Gun** (Inoue, 1949)
 27. **The Red Badge of Courage** (Crane, 1895)
 28. **Old Masters** (Bernhard, 1985)
+29. **The Trial** (Kafka, 1925)
 
 ## Tier 3
 *Extremely inventive but not in the manner above.*
 
-29. **Don Quixote** (Cervantes, 1605/1615)
-30. **The Trial** (Kafka, 1925)
+30. **Don Quixote** (Cervantes, 1605/1615)
 31. **Heart of Darkness** (Conrad, 1899)
 32. **The Stranger** (Camus, 1942)
 
@@ -52,9 +52,10 @@
 36. **Frankenstein** (Shelley, 1818)
 37. **Adventures of Huckleberry Finn** (Twain, 1884)
 38. **1984** (Orwell, 1949)
-39. **The Catcher in the Rye** (Salinger, 1951)
-40. **The Grapes of Wrath** (Steinbeck, 1939)
-41. **Pnin** (Nabokov, 1957)
-42. **On the Road** (Kerouac, 1957)
-43. **Dracula** (Stoker, 1897)
-44. **To Kill a Mockingbird** (Lee, 1960)
+39. **Jane Eyre** (Brontë, 1847)
+40. **The Catcher in the Rye** (Salinger, 1951)
+41. **The Grapes of Wrath** (Steinbeck, 1939)
+42. **Pnin** (Nabokov, 1957)
+43. **On the Road** (Kerouac, 1957)
+44. **Dracula** (Stoker, 1897)
+45. **To Kill a Mockingbird** (Lee, 1960)
