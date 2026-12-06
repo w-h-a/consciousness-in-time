@@ -9,8 +9,9 @@
 5. Great Expectations, Dickens, 1860–61
 6. Frankenstein, Shelley, 1818
 7. Adventures of Huckleberry Finn, Twain, 1884
-8. Dracula, Stoker, 1897
-9. 
+8. Jane Eyre, Brontë, 1847
+9. Dracula, Stoker, 1897
+10. 
 
 ## Modernism (~1900–1945)
 
