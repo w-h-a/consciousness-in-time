@@ -5,16 +5,17 @@
 1. Notes from Underground, Dostoevsky, 1864
 2. Hunger, Hamsun, 1890
 3. The Red Badge of Courage, Crane, 1895
-4. Castle Rackrent, Edgeworth, 1800
-5. Wuthering Heights, Brontë, 1847
-6. Great Expectations, Dickens, 1860–61
-7. Frankenstein, Shelley, 1818
-8. Adventures of Huckleberry Finn, Twain, 1884
-9. Jane Eyre, Brontë, 1847
-10. Dracula, Stoker, 1897
-11. 
+4. Michael Kohlhaas, Kleist, 1810
+5. Castle Rackrent, Edgeworth, 1800
+6. Wuthering Heights, Brontë, 1847
+7. Great Expectations, Dickens, 1860–61
+8. Frankenstein, Shelley, 1818
+9. Adventures of Huckleberry Finn, Twain, 1884
+10. Jane Eyre, Brontë, 1847
+11. Dracula, Stoker, 1897
+12. 
 
-## Modernism (~1900–1945)
+## Modernism (1900–1945)
 
 1. As I Lay Dying, Faulkner, 1930
 2. The Good Soldier, Ford, 1915
@@ -31,7 +32,7 @@
 13. The Master and Margarita, Bulgakov, 1928–40, pub. 1967
 14. 
   
-## Postwar (~1946–1979)
+## Postwar (1946–1979)
 
 1. The Hour of the Star, Lispector, 1977
 2. Lolita, Nabokov, 1955

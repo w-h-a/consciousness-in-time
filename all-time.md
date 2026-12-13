@@ -1,7 +1,7 @@
 # All-Time Favorites
 
 ## Tier 1
-*Favorite use of discovering consciousness through time.*
+*Favorite use of consciousness and time.*
 
 1. **Wittgenstein's Nephew** (Bernhard, 1982)
 2. **Woodcutters** (Bernhard, 1984)
@@ -42,21 +42,22 @@
 30. **Don Quixote** (Cervantes, 1605/1615)
 31. **Heart of Darkness** (Conrad, 1899)
 32. **The Stranger** (Camus, 1942)
+33. **Michael Kohlhaas** (Kleist, 1810)
 
 ## Tier 4
 *Other well-crafted novels.*
 
-33. **Castle Rackrent** (Edgeworth, 1800)
-34. **Solaris** (Lem, 1961)
-35. **Wuthering Heights** (Brontë, 1847)
-36. **Great Expectations** (Dickens, 1860–61)
-37. **Frankenstein** (Shelley, 1818)
-38. **Adventures of Huckleberry Finn** (Twain, 1884)
-39. **1984** (Orwell, 1949)
-40. **Jane Eyre** (Brontë, 1847)
-41. **The Catcher in the Rye** (Salinger, 1951)
-42. **The Grapes of Wrath** (Steinbeck, 1939)
-43. **Pnin** (Nabokov, 1957)
-44. **On the Road** (Kerouac, 1957)
-45. **Dracula** (Stoker, 1897)
-46. **To Kill a Mockingbird** (Lee, 1960)
+34. **Castle Rackrent** (Edgeworth, 1800)
+35. **Solaris** (Lem, 1961)
+36. **Wuthering Heights** (Brontë, 1847)
+37. **Great Expectations** (Dickens, 1860–61)
+38. **Frankenstein** (Shelley, 1818)
+39. **Adventures of Huckleberry Finn** (Twain, 1884)
+40. **1984** (Orwell, 1949)
+41. **Jane Eyre** (Brontë, 1847)
+42. **The Catcher in the Rye** (Salinger, 1951)
+43. **The Grapes of Wrath** (Steinbeck, 1939)
+44. **Pnin** (Nabokov, 1957)
+45. **On the Road** (Kerouac, 1957)
+46. **Dracula** (Stoker, 1897)
+47. **To Kill a Mockingbird** (Lee, 1960)
