@@ -5,13 +5,14 @@
 1. Notes from Underground, Dostoevsky, 1864
 2. Hunger, Hamsun, 1890
 3. The Red Badge of Courage, Crane, 1895
-4. Wuthering Heights, Brontë, 1847
-5. Great Expectations, Dickens, 1860–61
-6. Frankenstein, Shelley, 1818
-7. Adventures of Huckleberry Finn, Twain, 1884
-8. Jane Eyre, Brontë, 1847
-9. Dracula, Stoker, 1897
-10. 
+4. Castle Rackrent, Edgeworth, 1800
+5. Wuthering Heights, Brontë, 1847
+6. Great Expectations, Dickens, 1860–61
+7. Frankenstein, Shelley, 1818
+8. Adventures of Huckleberry Finn, Twain, 1884
+9. Jane Eyre, Brontë, 1847
+10. Dracula, Stoker, 1897
+11. 
 
 ## Modernism (~1900–1945)
 
