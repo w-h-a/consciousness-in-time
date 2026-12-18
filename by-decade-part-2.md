@@ -42,9 +42,9 @@
 
 1. Wittgenstein's Nephew, Bernhard, 1982 
 2. Woodcutters, Bernhard, 1984 
-3. The Melancholy of Resistance, Krasznahorkai, 1989 
-4. Sátántangó, Krasznahorkai, 1985 
-5. Extinction, Bernhard, 1986 
+3. Extinction, Bernhard, 1986 
+4. The Melancholy of Resistance, Krasznahorkai, 1989 
+5. Sátántangó, Krasznahorkai, 1985 
 6. An Artist of the Floating World, Ishiguro, 1986 
 7. Concrete, Bernhard, 1982 
 8. The Remains of the Day, Ishiguro, 1989
@@ -55,7 +55,7 @@
 
 ## 1990s
 
-1. War and War, Krasznahorkai, 1999
-2. The Rings of Saturn, Sebald, 1995
+1. The Rings of Saturn, Sebald, 1995
+2. War and War, Krasznahorkai, 1999
 3. The Unconsoled, Ishiguro, 1995
 4. 

@@ -9,11 +9,12 @@
 5. Castle Rackrent, Edgeworth, 1800
 6. Wuthering Heights, Brontë, 1847
 7. Great Expectations, Dickens, 1860–61
-8. Frankenstein, Shelley, 1818
-9. Adventures of Huckleberry Finn, Twain, 1884
-10. Jane Eyre, Brontë, 1847
-11. Dracula, Stoker, 1897
-12. 
+8. Emma, Austen, 1816
+9. Frankenstein, Shelley, 1818
+10. Adventures of Huckleberry Finn, Twain, 1884
+11. Jane Eyre, Brontë, 1847
+12. Dracula, Stoker, 1897
+13. 
 
 ## Modernism (1900–1945)
 
@@ -49,11 +50,11 @@
 
 1. Wittgenstein's Nephew, Bernhard, 1982
 2. Woodcutters, Bernhard, 1984
-3. War and War, Krasznahorkai, 1999
-4. The Melancholy of Resistance, Krasznahorkai, 1989
-5. Sátántangó, Krasznahorkai, 1985
-6. Extinction, Bernhard, 1986
-7. The Rings of Saturn, Sebald, 1995
+3. The Rings of Saturn, Sebald, 1995
+4. Extinction, Bernhard, 1986
+5. War and War, Krasznahorkai, 1999
+6. The Melancholy of Resistance, Krasznahorkai, 1989
+7. Sátántangó, Krasznahorkai, 1985
 8. An Artist of the Floating World, Ishiguro, 1986
 9. The Unconsoled, Ishiguro, 1995
 10. Concrete, Bernhard, 1982
