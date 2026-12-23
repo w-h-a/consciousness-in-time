@@ -1,7 +1,7 @@
 # All-Time Favorites
 
 ## Tier 1
-*Favorite use of consciousness and time.*
+*Favorite use of interiority and time.*
 
 1. **Wittgenstein's Nephew** (Bernhard, 1982)
 2. **Woodcutters** (Bernhard, 1984)
