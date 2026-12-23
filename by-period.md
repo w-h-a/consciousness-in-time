@@ -14,7 +14,8 @@
 10. Adventures of Huckleberry Finn, Twain, 1884
 11. Jane Eyre, Brontë, 1847
 12. Dracula, Stoker, 1897
-13. 
+13. The Gambler, Dostoevsky, 1866
+14. 
 
 ## Modernism (1900–1945)
 
