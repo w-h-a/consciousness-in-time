@@ -5,16 +5,16 @@
 1. Notes from Underground, Dostoevsky, 1864
 2. Hunger, Hamsun, 1890
 3. The Red Badge of Courage, Crane, 1895
-4. Michael Kohlhaas, Kleist, 1810
-5. Castle Rackrent, Edgeworth, 1800
-6. Wuthering Heights, Brontë, 1847
-7. Great Expectations, Dickens, 1860–61
-8. Emma, Austen, 1816
-9. Frankenstein, Shelley, 1818
-10. Adventures of Huckleberry Finn, Twain, 1884
-11. Jane Eyre, Brontë, 1847
-12. Dracula, Stoker, 1897
-13. The Gambler, Dostoevsky, 1866
+4. The Gambler, Dostoevsky, 1866
+5. Michael Kohlhaas, Kleist, 1810
+6. Castle Rackrent, Edgeworth, 1800
+7. Wuthering Heights, Brontë, 1847
+8. Great Expectations, Dickens, 1860–61
+9. Emma, Austen, 1816
+10. Frankenstein, Shelley, 1818
+11. Adventures of Huckleberry Finn, Twain, 1884
+12. Jane Eyre, Brontë, 1847
+13. Dracula, Stoker, 1897
 14. 
 
 ## Modernism (1900–1945)

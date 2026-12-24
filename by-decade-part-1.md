@@ -12,8 +12,8 @@
 ## 1860s 
 
 1. Notes from Underground, Dostoevsky, 1864
-2. Great Expectations, Dickens, 1860–61
-3. The Gambler, Dostoevsky, 1866
+2. The Gambler, Dostoevsky, 1866
+3. Great Expectations, Dickens, 1860–61
 4. 
 
 ## 1870s 
