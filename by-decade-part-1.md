@@ -18,7 +18,8 @@
 
 ## 1870s 
 
-1. 
+1. A Gentle Creature, Dostoevsky, 1876
+2. 
 
 ## 1880s 
 

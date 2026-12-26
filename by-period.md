@@ -15,7 +15,7 @@
 11. Adventures of Huckleberry Finn, Twain, 1884
 12. Jane Eyre, Brontë, 1847
 13. Dracula, Stoker, 1897
-14. 
+14. A Gentle Creature, Dostoevsky, 1876
 
 ## Modernism (1900–1945)
 
