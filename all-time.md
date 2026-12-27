@@ -62,4 +62,3 @@
 46. **Pnin** (Nabokov, 1957)
 47. **On the Road** (Kerouac, 1957)
 48. **Dracula** (Stoker, 1897)
-49. **To Kill a Mockingbird** (Lee, 1960)
