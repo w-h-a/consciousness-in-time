@@ -7,15 +7,16 @@
 3. The Red Badge of Courage, Crane, 1895
 4. The Gambler, Dostoevsky, 1866
 5. Michael Kohlhaas, Kleist, 1810
-6. Castle Rackrent, Edgeworth, 1800
-7. Wuthering Heights, Brontë, 1847
-8. Great Expectations, Dickens, 1860–61
-9. Emma, Austen, 1816
-10. Frankenstein, Shelley, 1818
-11. Adventures of Huckleberry Finn, Twain, 1884
-12. Jane Eyre, Brontë, 1847
-13. Dracula, Stoker, 1897
-14. A Gentle Creature, Dostoevsky, 1876
+6. The Devil's Elixirs, Hoffmann, 1815–1816
+7. Castle Rackrent, Edgeworth, 1800
+8. Wuthering Heights, Brontë, 1847
+9. Great Expectations, Dickens, 1860–61
+10. Emma, Austen, 1816
+11. Frankenstein, Shelley, 1818
+12. Adventures of Huckleberry Finn, Twain, 1884
+13. Jane Eyre, Brontë, 1847
+14. Dracula, Stoker, 1897
+15. A Gentle Creature, Dostoevsky, 1876
 
 ## Modernism (1900–1945)
 
