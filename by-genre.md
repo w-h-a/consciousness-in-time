@@ -65,9 +65,10 @@
 
 ## Gothic, Ghosts, and Horror
 
-1. **Wuthering Heights** (Brontë, 1847) 
-2. **Frankenstein** (Shelley, 1818) 
-3. **Dracula** (Stoker, 1897) 
+1. **The Devil's Elixirs** (Hoffmann, 1815–1816)
+2. **Wuthering Heights** (Brontë, 1847) 
+3. **Frankenstein** (Shelley, 1818) 
+4. **Dracula** (Stoker, 1897) 
 
 ## Historical
 
